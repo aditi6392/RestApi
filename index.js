@@ -5,6 +5,12 @@ const fs=require('fs');
 
 app.use(express.urlencoded({extended:false}))
 
+// USER ROUTES
+app.get("/users", (req, res) => {
+  res.send("Get all users");
+});
+
+
 app.get('/api/user',(req,res)=>{
     res.json(user);
 })
